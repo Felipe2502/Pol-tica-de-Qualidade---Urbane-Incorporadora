@@ -1,0 +1,570 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    --primary-color1: #395022;
+    --primary-color2: #2D2E2F;
+    --primary-color3: #54595f;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-size: cover;
+    overflow-y: scroll;
+    min-height: 100vh;
+}
+
+.nav-superior {
+    background-color: var(--primary-color1);
+    height: 18vh;
+}
+
+.urbane-logo {
+    max-width: 20%;
+    width: 17%;
+    position: relative;
+    left: 40%;
+    top: 16px;
+}
+
+.h2-politicaqualidade {
+    text-align: center;
+    font-size: 45px;
+    color: var(--primary-color2);
+    font-weight: 700;
+    font-family: "Nekst 2", sans-serif;
+    line-height: 3.5;
+}
+
+.paragrafo-imoveis {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Nekst 2", sans-serif;
+    color: var(--primary-color3);
+    line-height: 27px;
+    position: relative;
+    top: -25px;
+}
+
+.h2-erica {
+    text-align: center;
+    font-family: "Nekst 2", sans-serif;
+    font-weight: 700;
+    color: rgb(84, 89, 95);
+    line-height: 2.2;
+}
+
+.titulo-diretora {
+    text-align: center;
+    font-weight: 400;
+    font-family: "Nekst 2", sans-serif;
+    color: rgb(122, 122, 122);
+    font-size: 15px;
+    position: relative;
+    top: -10px;
+}
+
+hr {
+    position: relative;
+    top: 22px;
+    max-width: 90%;
+    width: 85%;
+    left: 7%;
+}
+
+.titulo-compromisso {
+    text-align: center;
+    line-height: 6.0;
+    color: var(--primary-color2);
+    font-weight: 700;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 34px;
+}
+
+.card-satisfacao {
+    max-width: 300px;
+    width: 296px;
+    border: 1px solid #2D2E2F;
+    height: 26vh;
+    border-radius: 7px;
+    margin-left: 17%;
+    margin-top: -50px;
+    background-color: #f1f1f1;
+}
+
+.curtida-logo {
+    max-width: 20%;
+    width: 18%;
+    position: relative;
+    left: 38%;
+    padding-top: 6%;
+}
+
+.p-cliente {
+    position: relative;
+    top: 13%;
+    right: 2%;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 500;
+    font-family: "Nekst 2", sans-serif;
+    color: var(--primary-color2);
+}
+
+.card-sustentabilidade {
+    max-width: 300px;
+    width: 296px;
+    border: 1px solid #2D2E2F;
+    border-radius: 7px;
+    height: 26vh;
+    position: relative;
+    left: 40%;
+    top: -165px;
+    background-color: #f1f1f1;
+}
+
+.sustentabilidade-logo {
+    max-width: 40%;
+    width: 37%;
+    position: relative;
+    left: 28%;
+    top: 4%;
+}
+
+.paragrafo-sustentabilidade {
+    font-weight: 500;
+    font-size: 17px;
+    text-align: center;
+    font-family: "Nekst 2", sans-serif;
+    color: var(--primary-color2);
+    position: relative;
+    top: 4%;
+}
+
+.card-melhoracontinua {
+    max-width: 300px;
+    width: 296px;
+    border: 1px solid #2D2E2F;
+    border-radius: 7px;
+    height: 26vh;
+    background-color: #f1f1f1;
+    position: relative;
+    left: 63%;
+    top: -329px;
+}
+
+.logo-grafico {
+    max-width: 30%;
+    width: 23%;
+    position: relative;
+    left: 36%;
+    top: 20px;
+    mix-blend-mode: multiply;
+}
+
+.paragrafo-grafico {
+    font-weight: 500;
+    font-size: 17px;
+    text-align: center;
+    font-family: "Nekst 2", sans-serif;
+    color: var(--primary-color2);
+    line-height: 4.4;
+}
+
+.card-canteiroobras {
+    max-width: 300px;
+    width: 299px;
+    border: 1px solid #2D2E2F;
+    border-radius: 7px;
+    height: 26vh;
+    background-color: #f1f1f1;
+    position: relative;
+    left: 28%;
+    top: -306px;
+}
+
+.canteiroobras-logo {
+    max-width: 40%;
+    width: 32%;
+    margin-left: 32%;
+    padding-top: 1%;
+}
+
+.paragrafo-canteiroobras {
+    font-weight: 500;
+    font-size: 17px;
+    text-align: center;
+    font-family: "Nekst 2", sans-serif;
+    color: var(--primary-color2);
+}
+
+.card-prazoeobras {
+    max-width: 300px;
+    width: 299px;
+    border: 1px solid #2D2E2F;
+    border-radius: 7px;
+    height: 26vh;
+    background-color: #f1f1f1;
+    float: right;
+    position: relative;
+    top: -470px;
+    right: 26%;
+}
+
+.prazo-logo {
+    max-width: 30%;
+    width: 23%;
+    mix-blend-mode: multiply;
+    margin: 0 auto;
+    display: block;
+    padding-top: 9%;
+}
+
+.paragrafo-prazoobra {
+    font-weight: 500;
+    font-size: 17px;
+    text-align: center;
+    font-family: "Nekst 2", sans-serif;
+    color: var(--primary-color2);
+    line-height: 2.0;
+}
+
+.footer-inferior {
+    display: flex;
+    flex-direction: column;
+    background-color: #848935;
+    height: 36vh;
+    position: relative;
+    top: -413px;
+    max-width: 100%;
+    width: 100%;
+}
+
+.titulo-equipeurbane {
+    font-size: 20px;
+    font-weight: 600;
+    color: #f1f1f1;
+    font-family: "Nekst 2", sans-serif;
+    padding-top: 5%;
+    line-height: 1.6rem;
+    padding-left: 8%;
+}
+
+.paragrafo-urbane {
+    color: #f1f1f1;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 4.0;
+    padding-left: 8%;
+}
+
+.h2-tel {
+    float: right;
+    color: #f1f1f1;
+    font-weight: 600;
+    font-size: 40px;
+    position: relative;
+    font-family: "Nekst 2", sans-serif;
+    top: -94px;
+    right: 12%;
+}
+
+.footer-inferior2 {
+    display: flex;
+    flex-direction: row;
+    background-color: #1D2A36;
+    height: 64vh;
+    position: relative;
+    top: -413px;
+}
+
+.urbane-logo2 {
+    max-width: 20%;
+    width: 18%;
+    position: relative;
+    right: 10%;
+    top: 14%;
+}
+
+.titulo-links {
+    font-weight: 400;
+    color: #f1f1f1;
+    font-family: "Rubki", sans-serif;
+    font-size: 28px;
+    padding-left: 43%;
+    position: relative;
+    top: -92px;
+}
+
+li, a {
+    color: #f1f1f1;
+    text-decoration: none;
+    list-style-type: none;
+    font-size: 12px;
+    font-weight: 400;
+    font-family: "Rubik", sans-serif;
+    line-height: 2.0rem;
+    text-align: left;
+    position: relative;
+    left: 292px;
+    top: -40px;
+    transition: color 0.3s;
+}
+
+li, a:hover {
+    color: #fcb900;
+}
+
+.titulo-cn {
+    font-weight: 400;
+    font-family: "Rubik", sans-serif;
+    color: #f1f1f1;
+    position: relative;
+    top: -317px;
+    left: 68%;
+    font-size: 28px;
+}
+
+.h3-vendas {
+    position: relative;
+    top: -298px;
+    color: #f1f1f1;
+    font-weight: 300;
+    font-size: 15px;
+    font-family: "Rubik", sans-serif;
+    float: right;
+    right: 27%;
+}
+
+.span-numero {
+    float: right;
+    position: relative;
+    top: -262px;
+    color: #f1f1f1;
+    right: 17%;
+    font-weight: 300;
+    font-family: "Rubik", sans-serif;
+    font-size: 16px;
+}
+
+.h3-atendcliente {
+    font-weight: 300;
+    font-family: "Rubik", sans-serif;
+    float: right;
+    font-size: 15px;
+    position: relative;
+    top: -223px;
+    right: 4%;
+    color: #f1f1f1;
+}
+
+.span-numero2 {
+    float: right;
+    position: relative;
+    top: -186px;
+    left: 6%;
+    color: #f1f1f1;
+    font-family: "Rubik", sans-serif;
+}
+
+.span-meuurbane {
+    float: right;
+    position: relative;
+    top: -150px;
+    left: 20%;
+    color: #f1f1f1;
+    font-weight: 300;
+    font-family: "Rubik", sans-serif;
+}
+
+.h3-trconosco {
+    float: right;
+    position: relative;
+    top: -110px;
+    left: 30%;
+    font-weight: 300;
+    font-family: "Rubik",sans-serif;
+    font-size: 15px;
+    color: #f1f1f1;
+}
+
+.span-rhmeuurbane {
+    font-weight: 300;
+    font-family: "Rubik", sans-serif;
+    position: relative;
+    left: 71%;
+    top: -73px;
+    color: #f1f1f1;
+}
+
+.zapp-logo {
+    max-width: 10%;
+    width: 2%;
+    position: relative;
+    left: 68%;
+    top: -647px;
+    mix-blend-mode: multiply;
+}
+
+.zapp-logo2 {
+    max-width: 10%;
+    width: 3%;
+    position: relative;
+    left: 910px;
+    top: -610px;
+    mix-blend-mode: multiply;
+}
+
+.caixa-logo {
+    max-width: 10%;
+    width: 2%;
+    margin: 0 auto;
+    display: block;
+    position: relative;
+    top: -613px;
+    left: 19%;
+}
+
+.caixa-logo2 {
+    max-width: 10%;
+    width: 2%;
+    position: relative;
+    left: 68%;
+    top: -560px;
+    mix-blend-mode: multiply;
+}
+
+.footer-inferior3 {
+    display: flex;
+    flex-direction: row;
+    background-color: #848935;
+    height: 17vh;
+    position: relative;
+    top: -548px;
+}
+
+.paragrafo-central {
+    color: #f1f1f1;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 4.0;
+    font-family: "Nekst 2", sans-serif;
+    padding-left: 11%;
+}
+
+.h3-mapa {
+    font-weight: 600;
+    font-size: 25px;
+    font-family: "Nekst 2", sans-serif;
+    color: #f1f1f1;
+    line-height: 5.0;
+    position: relative;
+    right: 11%;
+}
+
+.paragrafo-solicit {
+    color: #f1f1f1;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Nekst 2", sans-serif;
+    line-height: 4.0;
+}
+
+.h3-contato {
+    font-weight: 600;
+    font-size: 25px;
+    font-family: "Nekst 2", sans-serif;
+    color: #f1f1f1;
+    line-height: 5.0;
+    position: relative;
+    right: 90px;
+}
+
+.paragrafo-ligue {
+    color: #f1f1f1;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Nekst 2", sans-serif;
+    line-height: 4.0;
+    position: relative;
+    left: 45px;
+}
+
+.titulo-numero {
+    font-size: 25px;
+    font-weight: 600;
+    font-family: "Nekst 2", sans-serif;
+    color: #f1f1f1;
+    line-height: 5.0;
+    position: relative;
+    right: 4%;
+}
+
+.paragrafo-zapp {
+    color: #f1f1f1;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Nekst 2", sans-serif;
+    line-height: 4.0;
+    position: relative;
+    left: 6%;
+}
+
+.titulo-whatsapp {
+    font-size: 25px;
+    font-weight: 600;
+    font-family: "Nekst 2", sans-serif;
+    color: #f1f1f1;
+    line-height: 5.0;
+    position: relative;
+    right: 7px;
+}
+
+.local-logo {
+    max-width: 10%;
+    width: 3%;
+    position: relative;
+    top: -627px;
+    mix-blend-mode: multiply;
+    left: 7%;
+}
+
+.email-fechadologo {
+    max-width: 10%;
+    width: 3%;
+    position: relative;
+    left: 29%;
+    top: -672px;
+}
+
+.telefone-logo {
+    max-width: 10%;
+    width: 3%;
+    position: relative;
+    left: 46%;
+    top: -710px;
+}
+
+.zapp-logo3 {
+    max-width: 10%;
+    width: 6%;
+    position: relative;
+    left: 68%;
+    top: -760px;
+}
+
+.urbane-background {
+    display: flex;
+    flex-direction: row;
+    max-width: 100%;
+    width: 100%;
+    min-height: 120vh;
+    height: 118vh;
+    background-size: cover;
+    margin-top: -732px;
+    position: absolute;
+}
